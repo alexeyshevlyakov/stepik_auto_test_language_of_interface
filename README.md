@@ -1,0 +1,1 @@
+stepik homework "auto_test_language_of_interface"
